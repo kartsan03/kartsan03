@@ -4,7 +4,7 @@ I fix bugs in LLM libraries, inference servers and agent frameworks, build data 
 
 Upstream so far: **<!-- total starts -->121 merged pull requests in 17 projects<!-- total ends -->**, among them GitHub's Spec Kit, Docling, Semantica, txtai and Xinference. My study of how Solana validators order transactions took **1st place** in Superteam Ukraine's [Inside the Block](https://superteam.fun/earn/listing/inside-the-block-how-solana-validators-order-transactions) research bounty.
 
-[cryptobebra.xyz](https://cryptobebra.xyz) · [X](https://x.com/CryptoBebra) · UA / RU / EN
+[cryptobebra.xyz](https://cryptobebra.xyz) · UA / RU / EN
 
 ## Now
 
