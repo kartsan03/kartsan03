@@ -2,7 +2,7 @@
 
 I fix bugs in LLM libraries, inference servers and agent frameworks, build data pipelines, and ship small Solana apps. Most of the bugs I fix are the same bug: one layer reports something other than what the layer under it did.
 
-Upstream so far: **<!-- total starts -->121 merged pull requests in 17 projects<!-- total ends -->**, among them GitHub's Spec Kit, Docling, Semantica, txtai and Xinference. My study of how Solana validators order transactions took **1st place** in Superteam Ukraine's [Inside the Block](https://superteam.fun/earn/listing/inside-the-block-how-solana-validators-order-transactions) research bounty.
+Upstream so far: **<!-- total starts -->122 merged pull requests in 17 projects<!-- total ends -->**, among them GitHub's Spec Kit, Docling, Semantica, txtai and Xinference. My study of how Solana validators order transactions took **1st place** in Superteam Ukraine's [Inside the Block](https://superteam.fun/earn/listing/inside-the-block-how-solana-validators-order-transactions) research bounty.
 
 [cryptobebra.xyz](https://cryptobebra.xyz) · UA / RU / EN
 
@@ -16,6 +16,8 @@ Upstream so far: **<!-- total starts -->121 merged pull requests in 17 projects<
 
 ### Recently merged
 <!-- recent starts -->
+[xorbitsai/inference#6534](https://github.com/xorbitsai/inference/pull/6534): Describe the first routed replica when none is selected - 2026-12-17
+
 [semantica-agi/semantica#2314](https://github.com/semantica-agi/semantica/pull/2314): Treat long inline content as content, not a file path - 2026-12-10
 
 [semantica-agi/semantica#2315](https://github.com/semantica-agi/semantica/pull/2315): Apply merge_strategy to relationships in integrate_with_extracted - 2026-12-10
@@ -25,8 +27,6 @@ Upstream so far: **<!-- total starts -->121 merged pull requests in 17 projects<
 [xorbitsai/inference#6324](https://github.com/xorbitsai/inference/pull/6324): Roll back a failed catalog reload in the same actor-loop turn - 2026-12-05
 
 [punkpeye/fastmcp#605](https://github.com/punkpeye/fastmcp/pull/605): Advertise the parsed side of Zod 3 and Standard JSON Schema output schemas - 2026-12-04
-
-[docling-project/docling#5683](https://github.com/docling-project/docling/pull/5683): Keep every level of multi-level chart categories - 2026-12-04
 <!-- recent ends -->
 
 [All merged PRs](https://github.com/search?q=author%3Akartsan03+is%3Apr+is%3Amerged+-user%3Akartsan03&type=pullrequests)
@@ -37,7 +37,7 @@ Upstream so far: **<!-- total starts -->121 merged pull requests in 17 projects<
 | Project | Stars | Merged |
 | --- | --: | --: |
 | [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | 15k | [27](https://github.com/semantica-agi/semantica/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
-| [xorbitsai/inference](https://github.com/xorbitsai/inference) | 9.7k | [23](https://github.com/xorbitsai/inference/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
+| [xorbitsai/inference](https://github.com/xorbitsai/inference) | 9.7k | [24](https://github.com/xorbitsai/inference/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [github/spec-kit](https://github.com/github/spec-kit) | 156k | [22](https://github.com/github/spec-kit/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | 3.3k | [18](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [docling-project/docling](https://github.com/docling-project/docling) | 72k | [6](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
@@ -79,4 +79,4 @@ A few I liked:
 
 - [djinni-market-etl](https://github.com/kartsan03/djinni-market-etl): Djinni job postings in PostgreSQL, one observation per posting per run, so time to close and reopens can be counted. [Analysis recipes](https://github.com/kartsan03/djinni-market-etl/blob/main/docs/analysis.md)
 
-<sub>The upstream numbers and lists refresh every day from the GitHub API ([build_readme.py](build_readme.py)). Last change: <!-- updated starts -->16 December 2026<!-- updated ends -->.</sub>
+<sub>The upstream numbers and lists refresh every day from the GitHub API ([build_readme.py](build_readme.py)). Last change: <!-- updated starts -->17 December 2026<!-- updated ends -->.</sub>
