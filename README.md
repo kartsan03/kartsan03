@@ -43,7 +43,7 @@ UA / RU / EN
 | [docling-project/docling](https://github.com/docling-project/docling) | 72k | [6](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [neuml/txtai](https://github.com/neuml/txtai) | 14k | [5](https://github.com/neuml/txtai/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [embabel/embabel-agent](https://github.com/embabel/embabel-agent) | 4.6k | [4](https://github.com/embabel/embabel-agent/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
-| [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | 3.4k | [4](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
+| [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | 3.5k | [4](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 
 Also [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (3), [michaelhly/solana-py](https://github.com/michaelhly/solana-py/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (2), [mozilla-ai/any-llm](https://github.com/mozilla-ai/any-llm/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (2), [haydenbleasel/files-sdk](https://github.com/haydenbleasel/files-sdk/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (1), [jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (1), [kevinheavey/solders](https://github.com/kevinheavey/solders/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (1), [rekog-labs/MCP-Nest](https://github.com/rekog-labs/MCP-Nest/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (1), [TanStack/ai](https://github.com/TanStack/ai/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (1), [xorbitsai/xllamacpp-legacy](https://github.com/xorbitsai/xllamacpp-legacy/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) (1).
 <!-- projects ends -->
@@ -78,4 +78,4 @@ A few I liked:
 
 - [djinni-market-etl](https://github.com/kartsan03/djinni-market-etl): Djinni job postings in PostgreSQL, one observation per posting per run, so time to close and reopens can be counted. [Analysis recipes](https://github.com/kartsan03/djinni-market-etl/blob/main/docs/analysis.md)
 
-<sub>The upstream numbers and lists refresh every day from the GitHub API ([build_readme.py](build_readme.py)). Last change: <!-- updated starts -->23 December 2026<!-- updated ends -->.</sub>
+<sub>The upstream numbers and lists refresh every day from the GitHub API ([build_readme.py](build_readme.py)). Last change: <!-- updated starts -->25 December 2026<!-- updated ends -->.</sub>
