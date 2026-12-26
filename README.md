@@ -37,7 +37,7 @@ UA / RU / EN
 | Project | Stars | Merged |
 | --- | --: | --: |
 | [semantica-agi/semantica](https://github.com/semantica-agi/semantica) | 15k | [28](https://github.com/semantica-agi/semantica/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
-| [xorbitsai/inference](https://github.com/xorbitsai/inference) | 9.7k | [24](https://github.com/xorbitsai/inference/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
+| [xorbitsai/inference](https://github.com/xorbitsai/inference) | 9.8k | [24](https://github.com/xorbitsai/inference/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [github/spec-kit](https://github.com/github/spec-kit) | 157k | [22](https://github.com/github/spec-kit/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | 3.3k | [18](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
 | [docling-project/docling](https://github.com/docling-project/docling) | 72k | [6](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Akartsan03+is%3Amerged) |
@@ -78,4 +78,4 @@ A few I liked:
 
 - [djinni-market-etl](https://github.com/kartsan03/djinni-market-etl): Djinni job postings in PostgreSQL, one observation per posting per run, so time to close and reopens can be counted. [Analysis recipes](https://github.com/kartsan03/djinni-market-etl/blob/main/docs/analysis.md)
 
-<sub>The upstream numbers and lists refresh every day from the GitHub API ([build_readme.py](build_readme.py)). Last change: <!-- updated starts -->25 December 2026<!-- updated ends -->.</sub>
+<sub>The upstream numbers and lists refresh every day from the GitHub API ([build_readme.py](build_readme.py)). Last change: <!-- updated starts -->26 December 2026<!-- updated ends -->.</sub>
